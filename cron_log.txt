@@ -1,0 +1,4 @@
+--- Starting AdminDB Maintenance: 2026-05-08 13:02:02.063937 ---
+Applying logic: Incrementing metrics for Production Servers...
+Executing Full Backup to: /var/opt/mssql/backups/AdminDB_20260508_1302.bak
+--- SUCCESS: Backup file created inside container ---

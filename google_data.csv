@@ -1,0 +1,26 @@
+Date,Query,Clicks,Impressions,Database_Server
+2026-05-01,sql server backup failure,150,1200,DB-PROD-01
+2026-05-01,python odbc connection string,200,1500,DB-PROD-02
+2026-05-02,linux systemd service restart,80,900,DB-STAGE-01
+2026-05-02,azure sql admin permissions,310,2500,DB-PROD-01
+2026-05-03,mssql truncate vs delete,45,400,DB-DEV-01
+2026-05-03,powershell backup script,120,1100,DB-PROD-03
+2026-05-04,how to check sql health,90,850,DB-PROD-01
+2026-05-04,ubuntu crontab daily backup,110,1300,DB-STAGE-02
+2026-05-05,database deadlock troubleshooting,30,500,DB-PROD-02
+2026-05-05,port 1433 blocked firewall,210,1800,DB-PROD-01
+2026-05-06,slow query optimization sql,65,700,DB-DEV-02
+2026-05-06,restoring .bak file sql server,140,1600,DB-PROD-03
+2026-05-07,t-sql inner join syntax,85,950,DB-STAGE-01
+2026-05-07,backup database to disk cmd,175,1900,DB-PROD-01
+2026-05-08,managing user access levels,55,600,DB-PROD-02
+2026-05-08,ssms connection timeout,95,1100,DB-STAGE-02
+2026-05-09,sql server agent job failed,130,1400,DB-PROD-01
+2026-05-09,check disk space linux cli,250,2200,DB-STAGE-01
+2026-05-10,active directory sql login,75,800,DB-PROD-03
+2026-05-10,database mirroring vs clustering,40,450,DB-PROD-02
+2026-05-11,python automation logs,190,1700,DB-DEV-01
+2026-05-11,rebuilding indexes sql server,115,1250,DB-PROD-01
+2026-05-12,sysadmin interview questions,300,3000,DB-PROD-02
+2026-05-12,t-sql merge statement,50,550,DB-STAGE-02
+2026-05-13,automated database recovery,220,2100,DB-PROD-01
